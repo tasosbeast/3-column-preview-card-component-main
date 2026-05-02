@@ -5,8 +5,104 @@
   --Green-950: hsl(179, 100%, 13%);
   --Transparent-white: hsla(0, 0%, 100%, 0.75);
   --Gray-100: hsl(0, 0%, 95%);
+
+  --ff-header: "Big Shoulders", sans-serif;
+  --ff-body: "Lexend Deca", sans-serif;
 }
 
 body {
+    position: relative;
   font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: var(--ff-body);
+  color: var(--Transparent-white);
+  padding: 20px;
+}
+
+h2 {
+  font-family: var(--ff-header);
+  color: var(--Gray-100);
+  text-transform: uppercase;
+  font-size: 1.7rem;
+}
+
+.container {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.container section {
+  padding: 2.2rem 2rem;
+  width: 275px;
+}
+
+img {
+  width: 50px;
+}
+
+section p {
+  margin-bottom: 4rem;
+}
+
+button {
+  background-color: var(--Gray-100);
+  padding: 10px 25px;
+  border-radius: 60px;
+  border-color: var(--Gray-100);
+  border: 2px solid var(--Gray-100);
+  font-size: 1rem;
+  font-family: var(--ff-body);
+}
+
+.sedans button {
+  color: var(--Gold-500);
+}
+
+.suvs button {
+  color: var(--Cyan-800);
+}
+
+.luxury button {
+  color: var(--Green-950);
+}
+
+button:hover,
+button:active {
+  background-color: transparent;
+  color: var(--Gray-100);
+  cursor: pointer;
+}
+
+.sedans {
+  background-color: var(--Gold-500);
+}
+
+.suvs {
+  background-color: var(--Cyan-800);
+}
+
+.luxury {
+  background-color: var(--Green-950);
+}
+
+footer {
+  position: absolute;
+  color: var(--Gold-500);
+  bottom: 0px;
+}
+
+@media (max-width: 40rem) {
+  .container {
+    flex-direction: column;
+    width: 275px;
+  }
+
+  .container section {
+    width: 100%;
+  }
 }
